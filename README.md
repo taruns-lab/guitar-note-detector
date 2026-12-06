@@ -1,12 +1,22 @@
 # Guitar Note Detector
 
-A project that uses audio signal processing to detect musical notes from guitar recordings.
+A MATLAB project that analyzes guitar audio recordings using signal processing to detect individual musical notes. The program identifies signal peaks and labels the corresponding guitar notes.
 
-The repository includes the source code and a sample guitar audio file for testing the note detection process.
+A sample audio file is included for testing.
 
 ---
 
 ## Repository Contents
 
-- Source code for guitar note detection
-- Sample audio file for testing
+- `guitar-note-detector.m` — MATLAB source code
+- `guitar.wav` — Sample guitar recording
+
+---
+
+## Detected Peaks
+![Detected Peaks](detected-peaks.png)
+
+---
+
+## Detected Musical Notes
+![Detected Notes](detected-notes.png)
